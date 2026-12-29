@@ -1,5 +1,9 @@
 # cpugrad
 
+> This is the fork used by [Bolt](https://github.com/IllusionFpv/bolt-trainer), from [mikeoliphant/cpugrad](https://github.com/mikeoliphant/cpugrad).
+> It includes the work of [DLC86](https://github.com/DLC86) from [cpugrad-PNAM](https://github.com/DLC86/cpugrad-PNAM) (commits signed Codex and
+> ToneScientist): Adam, HyperA2, FiLM and a trainable FIR on the GPU, residual FFT in the MRSTFT, packed and cooperative convolutions, AMX.
+
 cpugrad is a C++ machine learning library for fast training on both CPU and GPU. It has no Python or CUDA dependency, and can be built straight into your own program. So far it is mostly aimed at time series data (ie: audio samples).
 
 ## Features
